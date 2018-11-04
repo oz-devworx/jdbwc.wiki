@@ -1,5 +1,5 @@
 <h2>JDBWC Description</h2>
-[[Image:JDBWC_concepts.jpg|thumb|200px|right|The JDBWC Concept]]
+[[Image:The JDBWC Concept|https://jdbwc.oz-devworx.com.au/images/2/2d/JDBWC_concepts.jpg]]
 <p>JDBWC is a Type-3 JDBC Driver, written in Java for connecting to a range of database types across computer networks. Supported databases are MySQL and PostgreSQL with plans for more. Suited to Java applications that require JDBC access across networks   like the internet or a local lan but do not wish to expose the remote database-server   through the remote hosts firewall. <strong>JDBWC</strong> is an acronym for <strong>Java-Data-Base-Web-Connector</strong>. JDBWC  has its own middleware server-written-in-PHP which is where the Web-Connector part of the name comes from.</p>
 <p>JDBWC is open-source and currently released under the GNU General Public License.<br /><br /></p>
 
