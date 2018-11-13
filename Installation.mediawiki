@@ -5,4 +5,4 @@
 * [http://jdbwc.oz-devworx.com.au/docs-1004/Install-1.0.0-4beta.html Version 1.0.0-4beta]
 ** [[Tips_for_SQL-Clients|Tips for Setting Up SQL-Clients]]
 * [http://jdbwc.oz-devworx.com.au/docs-1003/Install-1.0.0-3beta.html Version 1.0.0-3beta]
-* [[Version_1.0.0-2beta|Version-1.0.0-2beta]]
+* [[Version-1.0.0-2beta|Version-1.0.0-2beta]]
