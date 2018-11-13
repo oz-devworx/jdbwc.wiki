@@ -1,3 +1,4 @@
+<h2>Install docs by version</h2>
 <p>The Install docs are distributed with the Source and Binary releases of JDBWC.</p>
 
 * [http://jdbwc.oz-devworx.com.au/docs-1011rc/Install-1.0.1-1rc.html Version 1.0.1-1rc]
