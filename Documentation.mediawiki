@@ -3,7 +3,7 @@
 <h3>'''Version 1.0.1-1rc'''</h3>
 
 * [http://jdbwc.oz-devworx.com.au/docs-1011rc/Install-1.0.1-1rc.html Version 1.0.1-1rc]
-** [[Tips_for_SQL-Clients|Tips for Setting Up SQL-Clients]]
+** [[Tips for SQL-Clients|Tips for Setting Up SQL-Clients]]
 * [http://jdbwc.oz-devworx.com.au/docs-1011rc/javadocs/jdbwc/index.html Browse: JDBC Driver - Javadocs (application side)]
 * [http://jdbwc.oz-devworx.com.au/docs-1011rc/javadocs/data-handler/index.html Browse: DataHandler - Javadocs]
 * [http://jdbwc.oz-devworx.com.au/docs-1011rc/GPL-LICENSE.txt LICENSE]
@@ -13,7 +13,7 @@
 <h3>'''Version 1.0.0-4beta'''</h3>
 
 * [http://jdbwc.oz-devworx.com.au/docs-1004/Install-1.0.0-4beta.html Version 1.0.0-4beta]
-** [[Tips_for_SQL-Clients|Tips for Setting Up SQL-Clients]]
+** [[Tips for SQL-Clients|Tips for Setting Up SQL-Clients]]
 * [http://jdbwc.oz-devworx.com.au/docs-1004/javadocs/jdbwc/index.html Browse: JDBC Driver - Javadocs (application side)]
 * [http://jdbwc.oz-devworx.com.au/docs-1004/javadocs/data-handler/index.html Browse: DataHandler - Javadocs]
 * [http://jdbwc.oz-devworx.com.au/docs-1004/GPL-LICENSE.txt LICENSE]
