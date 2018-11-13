@@ -1,0 +1,5 @@
+[[https://jdbwc.oz-devworx.com.au/images/7/70/MediaWikiSidebarLogo.png|alt=JDBWC Logo]]
+<br>
+[[Home|Home]]<br>
+[[Installation|Installation]]<br>
+[[Downloads|Downloads]]<br>
