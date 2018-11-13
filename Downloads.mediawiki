@@ -1,0 +1,13 @@
+<h2>Official Releases</h2>
+<p>Official releases are made when the project seems stable and has reached the end of a development target.<br />
+https://sourceforge.net/projects/jdbwc/files/</p>
+<h2>Development Files</h2>
+<p>Development files are usually stable enough to function due to the updates being made in batches and being pre-tested prior to committing to source. However complete areas may not function depending on whats being worked on and the stage of completion that has been reached.</p>
+<b>GitHub hosts the most recent development files</b> as well as release packages. When official releases are made they are also made available at SourceForge in the <b>Files</b> section.<br />
+https://github.com/oz-devworx/jdbwc<br />
+https://github.com/oz-devworx/jdbwc/releases  <i>(release bundles)</i><br /><br />
+<p><b>SVN at SourceForge</b><br />
+You can browse the development sources and download them as a compressed file from the older SVN repo. If you intend to download a copy, unless you want everything, its recommended to browse to the version you are after and use the download link from there<br />
+https://jdbwc.svn.sourceforge.net/viewvc/jdbwc/DriverBundle/JDBWC_1.x.x/</p>
+<p>or use an SVN client to browse and Checkout the files. Commits are not permitted. The SVN URL is</p>
+<pre>svn co https://jdbwc.svn.sourceforge.net/svnroot/jdbwc/DriverBundle/JDBWC_1.x.x/ jdbwc </pre>
