@@ -1,1 +1,0 @@
-[[https://oz-devworx.github.io/jdbwc/images/7/70/MediaWikiSidebarLogodb01.png|alt=JDBWC Logo]]
